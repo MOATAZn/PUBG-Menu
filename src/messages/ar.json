@@ -1,0 +1,66 @@
+{
+  "Navbar": {
+    "brand": "  بابجي تشيكن",
+    "menu": "القائمة",
+    "about": "عن المطعم",
+    "locations": "المواقع",
+    "contact": "اتصل بنا"
+  },
+  "Index": {
+    "badge": "أقوى طعم في مصر",
+    "title": "بـابـجـي ",
+    "stitle": "تشيكن ",
+    "description": "استعد لأقوى تجربة دجاج وبيتزا.. طعم لا يقاوم وأداء عالمي",
+    "viewMenu": "اكتشف القائمة",
+    "viewOffers": "شاهد العروض",
+    "location": "أماكن الإنزال (فروعنا)"
+  },
+   "TodayOffers": {
+    "title": "عروض اليوم الخاصة",
+    "subtitle": "احصل على هذه العروض المذهلة قبل نفاذها!",
+    "off": "خصم",
+    "orderNow": "اطلب الآن",
+    "save": "وفر"
+  } ,
+  "Footer": {
+    "brandName": "  بابجي تشيكن",
+    "brandDescription": "استمتع بأفضل دجاج مقرمش في المدينة. طازج، لذيذ، ومصنوع دائمًا بحب.",
+    "contactTitle": "اتصل بنا",
+    "locationsTitle": "فروعنا",
+    "followUs": "تابعنا",
+    "openingHours": "ساعات العمل",
+    "hours": "يوميًا: 10:00 صباحًا - 12:00 منتصف الليل",
+    "allRightsReserved": "جميع الحقوق محفوظة",
+    "poweredBy": "مشغل بواسطة"
+  } ,
+  "Menu": {
+    "title": "قائمتنا",
+    "subtitle": "اكتشف و جباتنا اللذيذة",
+    "orderNow": "اطلب الآن",
+    "egp": "جنيه",
+    "sizes": "الأحجام",
+    "pieces": "قطعة",
+    "addToCart": "أضف للسلة",
+    "viewDetails": "عرض التفاصيل",
+    "categories": {
+      "pizza": "بيتزا بابجي",
+      "chickenTenderMeals": "وجبات تشيكن تيندر",
+      "chickenSandwiches": "بابجى تشيكن ساندويتش",
+      "roundSandwiches": "راوند بابجى تشيكن ساندوتش",
+      "pubgMeals": "مسحب بابجـي",
+      "familyMeals": "وجبات بابجي العائلية",
+      "additions": "إضافات",
+      "pubgBowls": "طاسات بابجي",
+      "pasta" : "المعكرونة",
+      "others": "أخرى"
+    },
+    "sizeOptions": {
+      "small": "صغيرة",
+      "medium": "وسط",
+      "large": "كبيرة",
+      "single": "سنجل",
+      "double": "دبل",
+      "triple": "تربل"
+    }
+  }
+}

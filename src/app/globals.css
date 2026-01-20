@@ -1,26 +1,31 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@theme {
+  /* Brand Colors - White and Yellow */
+  --color-primary: #FFC107;
+  /* Vibrant yellow */
+  --color-primary-dark: #FF9800;
+  /* Darker yellow/orange */
+  --color-accent-red: #E63946;
+  /* Red for accents (optional) */
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  /* Text Colors */
+  --color-text-main: #1A1A1A;
+  /* Dark for contrast */
+  --color-text-secondary: #FFFFFF;
+  /* White for readability */
+  --color-text-muted: #666666;
+  /* Gray for secondary text */
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+  /* Backgrounds */
+  --color-bg-main: #FFFFFF;
+  /* White background */
+  --color-bg-section: #FFF9C4;
+  /* Light yellow for sections */
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  --breakpoint-xs: 425px;
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
 }

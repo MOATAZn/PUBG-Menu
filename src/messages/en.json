@@ -1,0 +1,67 @@
+{
+   "Navbar": {
+    "brand": "PUBG Chicken",
+    "menu": "Menu",
+    "about": "About",
+    "locations": "Locations",
+    "contact": "Contact Us"
+  },
+    "Index": {
+        "badge": "Top Tier Taste",
+        "title": "PUBG ",
+        "stitle": "Chicken ",
+        "description": "Prepare for the ultimate chicken and pizza experience. Winner Winner Chicken Dinner!",
+        "viewMenu": "Discover Menu",
+        "viewOffers": "View Offers",
+        "location": "Drop Zones (Branches)"
+    },
+    "TodayOffers": {
+    "title": "Today's Special Offers",
+    "subtitle": "Grab these amazing deals before they're gone!",
+    "off": "OFF",
+    "orderNow": "Order Now",
+    "save": "Save"
+  },
+  
+  "Footer": {
+    "brandName": "PUBG Chicken",
+    "brandDescription": "Experience the best crispy chicken in town. Fresh, delicious, and always made with love.",
+    "contactTitle": "Contact Us",
+    "locationsTitle": "Our Locations",
+    "followUs": "Follow Us",
+    "openingHours": "Opening Hours",
+    "hours": "Daily: 10:00 AM - 12:00 AM",
+    "allRightsReserved": "All rights reserved",
+    "poweredBy": "Powered by"
+} ,
+ "Menu": {
+    "title": "Our Menu",
+    "subtitle": "Discover our delicious meals",
+    "orderNow": "Order Now",
+    "egp": "EGP",
+    "sizes": "Sizes",
+    "pieces": "pieces",
+    "addToCart": "Add to Cart",
+    "viewDetails": "View Details",
+    "categories": {
+      "pizza": "PUBG Pizza",
+      "chickenTenderMeals": "Chicken Tender Meals",
+      "chickenSandwiches": "Chicken Sandwiches",
+      "roundSandwiches": "Round Sandwiches",
+      "pubgMeals": "PUBG  Boneless",
+      "familyMeals": "Family Meals",
+      "additions": "Additions",
+      "pubgBowls": "PUBG Bowls",
+      "pasta" : "Pasta",
+      "others": "Others"
+    },
+    "sizeOptions": {
+      "small": "Small",
+      "medium": "Medium",
+      "large": "Large",
+      "single": "Single",
+      "double": "Double",
+      "triple": "Triple"
+    }
+  }
+}
